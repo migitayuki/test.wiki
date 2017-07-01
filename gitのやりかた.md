@@ -3,4 +3,4 @@
 
 * http://www.backlog.jp/git-guide/
 
-** 字が太くなる **
+**字が太くなる**
